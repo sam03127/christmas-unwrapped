@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Monitor, Smartphone } from 'lucide-react';
+import { useHref } from 'react-router-dom';
 import styles from './live-preview.module.css';
 
 /**
@@ -10,6 +11,7 @@ import styles from './live-preview.module.css';
  */
 export function LivePreview() {
   const [mode, setMode] = useState<'mobile' | 'desktop'>('mobile');
+  const previewUrl = useHref('/preview/draft');
 
   return (
     <div className={styles.wrap}>
@@ -23,7 +25,7 @@ export function LivePreview() {
       </div>
       <div className={styles.stage}>
         <div className={`${styles.device} ${mode === 'mobile' ? styles.phone : styles.desktop}`}>
-          <iframe title="Live preview of your Christmas surprise" src="/preview/draft" className={styles.frame} />
+          <iframe title="Live preview of your Christmas surprise" src={previewUrl} className={styles.frame} />
         </div>
       </div>
     </div>
