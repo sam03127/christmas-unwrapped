@@ -1,0 +1,11 @@
+**/.env.local
+**/.env.*.local
+.bit/
+.tmp/
+.vscode/
+.history
+.mcp.json
+node_modules/
+**/node_modules/
+dist/
+**/dist/
