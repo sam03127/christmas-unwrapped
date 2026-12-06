@@ -1,6 +1,6 @@
 import { Suspense, lazy } from 'react';
 import { Routes, Route } from 'react-router-dom';
-import './design/tokens.module.css';
+import './design/tokens.css';
 import { LandingPage } from './landing/landing-page.js';
 import { NotFoundPage } from './app/not-found-page.js';
 import { ErrorBoundary } from './app/error-boundary.js';
